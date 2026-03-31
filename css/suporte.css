@@ -1,0 +1,197 @@
+:root {
+            --preto: #121212;
+            --preto-claro: #1A1A1A;
+            --prata: #C0C0C0;
+            --ouro: #D4AF37;
+            --ouro-dark: #b8860b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--preto);
+            color: var(--prata);
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            /* Evita scroll na página toda, apenas no chat */
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(145deg, #111, var(--preto-claro));
+            padding: 20px 40px;
+            border-bottom: 2px solid var(--ouro);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        header h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 26px;
+            letter-spacing: 3px;
+            color: #D4AF37;
+            text-transform: uppercase;
+        }
+
+        /* ÁREA DE CHAT */
+        #chatContainer {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            /* Organiza as mensagens em coluna */
+            gap: 15px;
+        }
+
+        /* Estilo dos Balões */
+        .message {
+            max-width: 70%;
+            padding: 12px 18px;
+            border-radius: 15px;
+            line-height: 1.4;
+            font-size: 15px;
+            word-wrap: break-word;
+        }
+
+        /* Você na Direita */
+        .user-msg {
+            align-self: flex-end;
+            background-color: var(--ouro);
+            color: #000;
+            font-weight: 500;
+            border-bottom-right-radius: 2px;
+            border: 1px solid var(--ouro);
+        }
+
+        /* Aurora na Esquerda */
+        .ai-msg {
+            align-self: flex-start;
+            background-color: #252525;
+            color: var(--prata);
+            border: 1px solid var(--ouro);
+            /* Borda dourada que você pediu */
+            border-bottom-left-radius: 2px;
+        }
+
+        .ai-msg strong {
+            color: var(--ouro);
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* INPUT AREA */
+        .input-area {
+            background-color: #0a0a0a;
+            padding: 25px 40px;
+            display: flex;
+            gap: 15px;
+            border-top: 1px solid #333;
+        }
+
+        input {
+            flex: 1;
+            background: #1a1a1a;
+            border: 1px solid #444;
+            padding: 15px 20px;
+            color: white;
+            border-radius: 30px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: var(--ouro);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+        }
+
+        button {
+            background-color: var(--ouro);
+            border: none;
+            padding: 0 30px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: var(--ouro-dark);
+            transform: translateY(-2px);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Scrollbar customizada */
+        #chatContainer::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        #chatContainer::-webkit-scrollbar-thumb {
+            background: var(--ouro);
+            border-radius: 10px;
+        }
+
+        .status-container {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            /* Espaço entre a bolinha e o texto */
+            background: rgba(212, 175, 55, 0.1);
+            /* Um fundo bem sutil dourado */
+            padding: 5px 15px;
+            border-radius: 20px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .status-bolinha {
+            color: #00ff00;
+            /* Verde neon para parecer ativo */
+            font-size: 18px;
+            text-shadow: 0 0 8px #00ff00;
+            /* Efeito de brilho (Glow) */
+            animation: pulsar 2s infinite;
+        }
+
+        .status-texto {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--prata);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Efeito de pulsar a luzinha */
+        @keyframes pulsar {
+            0% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.4;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }

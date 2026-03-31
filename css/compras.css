@@ -1,0 +1,173 @@
+body {
+    background: linear-gradient(180deg, #0f0f0f, #1a1a1a);
+    color: #C0C0C0;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 40px;
+}
+
+
+h1 {
+    text-align: center;
+    color: #D4AF37;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+
+.carrinho {
+    max-width: 900px;
+    margin: auto;
+    background: #111;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+}
+
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #1a1a1a;
+    padding: 18px;
+    border-radius: 14px;
+    margin-bottom: 18px;
+    transition: 0.3s;
+}
+
+.item:hover {
+    transform: scale(1.01);
+    background: #202020;
+}
+
+
+.item img {
+    width: 160px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+.item strong {
+    font-size: 18px;
+    color: #fff;
+}
+
+.item div {
+    line-height: 1.5;
+}
+
+.total {
+    margin-top: 20px;
+    font-size: 22px;
+    color: #D4AF37;
+}
+
+.btn-finalizar {
+    margin-top: 25px;
+    padding: 14px 22px;
+    background: #D4AF37;
+    color: #000;
+    border: none;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-finalizar:hover {
+    opacity: 0.9;
+}
+.btn-remover {
+    background: transparent;
+    color: #ff4d4d;
+    border: 1px solid #ff4d4d;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-remover:hover {
+    background: #ff4d4d;
+    color: #000;
+}
+.topo {
+    width: 100%;
+    background-color: #111;
+    padding: 15px 30px;
+    margin: -40px -40px 30px -40px; /* corrige o padding do body */
+    border-bottom: 1px solid #333;
+}
+
+.topo h2 {
+    margin: 0;
+    color: #D4AF37;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 26px;
+    letter-spacing: 3px;
+    color: #D4AF37;
+    text-transform: uppercase;
+    text-decoration: none;
+    
+}
+
+.logo:hover {
+    opacity: 0.8;
+}
+
+.total {
+    margin-top: 25px;
+    font-size: 24px;
+    color: #D4AF37;
+    text-align: right;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+.btn-finalizar {
+    display: block;
+    margin: 30px auto 0;
+    padding: 16px 30px;
+    background: linear-gradient(135deg, #D4AF37, #b8962e);
+    color: #000;
+    border: none;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-finalizar:hover {
+    transform: scale(1.05);
+}
+.carrinho p {
+    text-align: center;
+    font-size: 18px;
+    opacity: 0.7;
+}
+#toast {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: linear-gradient(135deg, #D4AF37, #b8962e);
+    color: #000;
+    padding: 14px 22px;
+    border-radius: 12px;
+    font-weight: bold;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.4s ease;
+    z-index: 9999;
+    pointer-events: none;
+}
+#toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+

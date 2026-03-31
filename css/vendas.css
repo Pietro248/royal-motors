@@ -1,0 +1,256 @@
+ :root {
+            --preto: #1A1A1A;
+            /* 60% - Cor Predominante (Fundo) */
+            --prata: #C0C0C0;
+            /* 30% - Cor Secundária (Textos e Bordas) */
+            --ouro: #D4AF37;
+            /* 10% - Cor de Destaque (Detalhes e Botão) */
+        }
+
+        /* AJUSTE GLOBAL */
+        body {
+            background-color: var(--preto);
+            color: var(--prata);
+            font-family: 'Segoe UI', sans-serif;
+            padding-top: 130px;
+            margin: 0;
+        }
+
+        /* HEADER */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: #111;
+            /* Um tom levemente mais escuro que o corpo */
+            padding: 20px 50px;
+            border-bottom: 2px solid var(--ouro);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .logo-container h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 26px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin: 0;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            color: #D4AF37;
+        }
+
+        /* A barra vertical separadora */
+        .logo-container h3 .divisor {
+            color: var(--prata);
+            opacity: 0.3;
+            margin: 0 15px;
+            font-weight: 200;
+        }
+
+        /* Parte "Vender" - Destaque final */
+        .logo-container h3 .pagina {
+            color: var(--ouro);
+            font-size: 18px;
+            font-weight: 400;
+            letter-spacing: 3px;
+        }
+
+        .form-venda {
+            width: 100%;
+            max-width: 800px;
+            background: #222;
+            /* Contraste suave com o fundo */
+            padding: 40px;
+            border-radius: 15px;
+            border: 1px solid rgba(192, 192, 192, 0.2);
+            /* Borda em Prata */
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            margin-bottom: 50px;
+        }
+
+        .form-venda h2 {
+            color: var(--ouro);
+            text-align: center;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+
+        .grid-campos {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .campo {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            color: var(--prata);
+            /* 30% */
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            background: #111;
+            border: 1px solid #444;
+            /* Borda discreta */
+            color: white;
+            border-radius: 5px;
+            margin-bottom: 5px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: var(--ouro);
+            /* Destaque em Ouro ao clicar */
+        }
+
+        .grid-campos {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+
+        button[type="submit"] {
+            width: 100%;
+            padding: 18px;
+            background-color: var(--ouro);
+            color: #000;
+            /* Texto preto para contraste no botão dourado */
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: 0.3s ease;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #b8860b;
+            /* Ouro mais escuro no hover */
+            transform: scale(1.01);
+        }
+
+        .status-sistema {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            letter-spacing: 1px;
+            color: var(--prata);
+            font-weight: bold;
+        }
+
+        .status-sistema .dot {
+            width: 8px;
+            height: 8px;
+            background: #00ff00;
+            border-radius: 50%;
+            box-shadow: 0 0 6px #00ff00;
+        }
+
+        .page-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding: 4px 6px;
+            /* respiro geral */
+        }
+
+        .vender-layout {
+            width: 100%;
+            max-width: 1400px;
+
+            display: grid;
+            grid-template-columns: 2.2fr 1fr;
+            gap: 4px;
+
+            align-items: flex-start;
+            /* IMPORTANTÍSSIMO */
+        }
+
+        .form-venda {
+            margin-top: 0;
+        }
+
+        .form-venda h2 {
+            margin-top: 1px;
+        }
+
+        .meus-carros {
+            background: #1e1e1e;
+            border: 1px solid rgba(192, 192, 192, 0.2);
+            border-radius: 15px;
+
+            padding: 30px 25px;
+            /* igual visual do form */
+            margin-top: 0;
+            /* garante alinhamento */
+
+            height: fit-content;
+        }
+
+        .meus-carros h3 {
+            color: var(--ouro);
+            margin-top: 0;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            font-size: 16px;
+        }
+
+        .meu-carro-item {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+            align-items: center;
+        }
+
+        .meu-carro-item img {
+            width: 55px;
+            height: 40px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .meu-carro-item .info {
+            flex: 1;
+        }
+
+        .meu-carro-item strong {
+            font-size: 13px;
+            display: block;
+        }
+
+        .acoes {
+            display: flex;
+            gap: 6px;
+            margin-top: 4px;
+        }
+
+        .acoes button {
+            font-size: 11px;
+            padding: 4px 8px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .acoes .danger {
+            background: #ff4d4d;
+            color: #000;
+        }

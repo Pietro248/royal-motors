@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Vender Veículo | Royal Motors</title>
+    <link rel="stylesheet" href="css/vendas.css">
+</head>
+
+<body>
+    <header>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+        <div class="logo-container" onclick="window.location.href='index.html'">
+            <h3>
+                <span class="royal">Royal Motors</span>
+                <span class="divisor">|</span>
+                <span class="pagina">Vender</span>
+            </h3>
+        </div>
+
+        <div class="status-sistema">
+            <span class="dot"></span>
+            <span>SISTEMA DE ANÚNCIOS</span>
+        </div>
+    </header>
+    <main class="page-container vender-layout">
+
+        <div class="form-venda">
+
+            <h2 style="text-align:center; color: var(--ouro);">ANUNCIAR NA ROYAL MOTORS</h2>
+            <form id="formVenda">
+                <div class="grid-campos">
+                    <div class="campo">
+                        <label>Nome do Veículo</label>
+                        <input type="text" id="v_nome" placeholder="Ex: Porsche 911" required>
+                    </div>
+                    <div class="campo">
+                        <label>Ano</label>
+                        <input type="number" id="v_ano" required>
+                    </div>
+                    <div class="campo">
+                        <label>Categoria</label>
+                        <select id="v_cat">
+                            <option value="musclecars">MuscleCar</option>
+                            <option value="supercar">Supercar</option>
+                            <option value="hypercars">Hypercars</option>
+                            <option value="conversível">Conversível</option>
+                            <option value="pickups">Pick-ups</option>
+                            <option value="premium">Premium</option>
+                            <option value="luxury">Luxury</option>
+                            <option value="f1">Fórmula 1</option>
+                            <option value="jdms">JDM</option>
+                            <option value="Moto">Motos</option>
+                        </select>
+                    </div>
+                    <div class="campo">
+                        <label>Preço (R$)</label>
+                        <input type="text" id="v_preco" required>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label>Informações do Motor</label>
+                    <input type="text" id="v_motor" placeholder="Ex: V8 4.0L Biturbo" required>
+                </div>
+
+                <div class="campo">
+                    <label>URL da Imagem do Carro (JPG/PNG)</label>
+                    <input type="url" id="v_img" placeholder="https://..." required>
+                </div>
+
+                <div class="grid-campos">
+                    <div class="campo">
+                        <label>URL da Logo da Marca (PNG)</label>
+                        <input type="url" id="v_logo" placeholder="https://...">
+                    </div>
+                    <div class="campo">
+                        <label>URL do Comercial (YouTube)</label>
+                        <input type="url" id="v_comercial" placeholder="https://youtube.com/...">
+                    </div>
+                </div>
+
+                <button type="submit">PUBLICAR VEÍCULO</button>
+            </form>
+        </div>
+        <aside class="meus-carros">
+            <h3>Seus Carros</h3>
+            <div id="listaMeusCarros"></div>
+        </aside>
+        <script src="js/vendas.js"></script>
+</body>
+
+</html>

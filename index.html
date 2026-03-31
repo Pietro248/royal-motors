@@ -1,0 +1,1131 @@
+g
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Motors | Compra e Venda</title>
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<style>
+
+</style>
+
+<body>
+    <header class="header">
+        <div class="logo-area">
+            <h1>ROYAL MOTORS</h1>
+            <span>Sua máquina está aqui.</span>
+        </div>
+        <div class="user-menu">
+            <button id="btnLoginTopo" class="user-btn">Login</button>
+
+            <div id="dropdownUser" class="dropdown">
+                <a href="Vender.html">Vender veículo</a>
+                <button onclick="logout()">Sair</button>
+            </div>
+        </div>
+    </header>
+    <div id="toast"></div>
+
+    <aside class="sidebar">
+        <h4>CATEGORIAS</h4>
+        <a href="#musclecars">MuscleCars</a>
+        <a href="#supercars">Supercars</a>
+        <a href="#hypercars">Hypercars</a>
+        <a href="#conversivel">Conversível</a>
+        <a href="#pickups">Pick-ups</a>
+        <a href="#premium">Premium</a>
+        <a href="#luxury">Luxury</a>
+        <a href="#f1">Fórmula 1</a>
+        <a href="#jdms">JDMs</a>
+        <a href="#motos">Motos</a>
+        <a href="compra.html">Comprar</a>
+
+        <div class="contato-box">
+            <h4>CONTATO</h4>
+            <a href="mailto:contato@royalmotors.com">
+                • RoyalMotors@gmail.com
+            </a>
+
+            <a href="https://wa.me/5511999999999" target="_blank">
+                • WhatsApp
+            </a>
+            <a href="https://www.google.com/maps?q=Avenida+Paulista+1000+São+Paulo" target="_blank">
+                • Localização
+            </a>
+            <a href="Suporte.html">
+                • Suporte
+            </a>
+
+
+        </div>
+    </aside>
+
+    <div class="container">
+        <section class="top-vendas">
+            <h2>Carros do mês</h2>
+
+            <div class="slider">
+                <img id="slider-img" src="" alt="">
+                <div class="info">
+                    <span id="rank"></span>
+                    <h3 id="vendas"></h3>
+                    <h3 id="nome"></h3>
+                    <p id="preco"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MUSCLE CARS -->
+        <h2 id="musclecars" class="categoria-titulo">MuscleCars</h2>
+        <div class="grid-carros" data-categoria="musclecars">
+
+            <!-- Mustang -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=UzruyIE3_g0')">
+                    <img src="https://i.pinimg.com/736x/6b/9c/de/6b9cdeadbd72e7040f16710891dc131f.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Ford_logo_flat.svg"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Ford Mustang GT',
+    890000,
+    'https://i.pinimg.com/736x/6b/9c/de/6b9cdeadbd72e7040f16710891dc131f.jpg'
+  )">
+                    Guardar
+                </button>
+
+                <div class="car-info">
+                    <h4>Ford Mustang GT</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">Especificações</button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 890.000</p>
+                    <p><strong>Motor:</strong> V8 5.0 Coyote aspirado</p>
+                    <p><strong>Potência:</strong> 466 cv</p>
+                    <p><strong>Torque:</strong> 57 kgfm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Automático 10 marchas</p>
+                    <p><strong>0–100 km/h:</strong> 4,3 s</p>
+                    <p><strong>Velocidade máxima:</strong> 250 km/h</p>
+                </div>
+            </div>
+
+            <!-- Challenger -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=nGRvm0-rAoU')">
+                    <img src="https://i.pinimg.com/1200x/6a/9f/d5/6a9fd576d878b575fd8ab927a1b1b899.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://www.carlogos.org/car-logos/dodge-logo-1994-640.png" class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Dodge Challenger SRT Demon',
+    1000000,
+    'https://i.pinimg.com/1200x/6a/9f/d5/6a9fd576d878b575fd8ab927a1b1b899.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Dodge Challenger SRT Demon</h4>
+
+                    <button class="btn-specs" onclick="toggleSpecs(this)">Especificações</button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 1.000.000</p>
+                    <p><strong>Motor:</strong>Supercharged 6.2 L V8 HEMI</p>
+                    <p><strong>Potência:</strong> 717 cv</p>
+                    <p><strong>Torque:</strong> 90,6 kgfm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> 8 veloc. automático</p>
+                    <p><strong>0–100 km/h:</strong> 3,6 – 3,9 s</p>
+                    <p><strong>Velocidade máxima:</strong> 320 km/h</p>
+                </div>
+            </div>
+
+            <!-- Camaro -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=11E2Fnj9TyE')">
+                    <img src="https://i.pinimg.com/736x/b3/c7/a7/b3c7a71512fbbf11ec4fff09a5d888ff.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://pngimg.com/uploads/chevrolet/%D1%81hevrolet_PNG116.png" class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Chevrolet Camaro Zl1 Exorcist',
+    1100000,
+    'https://i.pinimg.com/736x/b3/c7/a7/b3c7a71512fbbf11ec4fff09a5d888ff.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Chevrolet Camaro Zl1 Exorcist</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">Especificações</button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 1.100.000</p>
+                    <p><strong>Motor:</strong> V8 6.2 L naturalmente aspirado</p>
+                    <p><strong>Potência:</strong> 455 cv</p>
+                    <p><strong>Torque:</strong> 617 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Manual de 6 marchas / Automático de 10 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~4,0 s</p>
+                    <p><strong>Velocidade máxima:</strong> 290 km/h</p>
+                </div>
+            </div>
+        </div>
+        <!-- Super Cars -->
+        <h2 id="supercars" class="categoria-titulo">SuperCars</h2>
+        <div class="grid-carros" data-categoria="supercars">
+            <!-- McLaren Senna-->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=I3EBK7X1o8c')">
+                    <img src="https://i.pinimg.com/736x/b8/04/1e/b8041eae9e9b815b9f7635593dadc48b.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://img.icons8.com/ios_filled/512/FD7E14/mclaren.png" class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'McLaren Senna',
+    7500000,
+    'https://i.pinimg.com/736x/b8/04/1e/b8041eae9e9b815b9f7635593dadc48b.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>McLaren Senna</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 7.500.000</p>
+                    <p><strong>Motor:</strong> V8 4.0 L biturbo</p>
+                    <p><strong>Potência:</strong> 800 cv</p>
+                    <p><strong>Torque:</strong> 800 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Automático de 7 marchas (seamless shift)</p>
+                    <p><strong>0–100 km/h:</strong> ~2,8 s</p>
+                    <p><strong>Velocidade máxima:</strong> 335 km/h</p>
+
+
+                </div>
+            </div>
+            <!-- Lamborghini Aventador SVJ -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=viW44cUfxCE')">
+                    <img src="https://i.pinimg.com/736x/ed/ba/b0/edbab04bf51cab6ce8e8df42ade05620.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://cdn.freebiesupply.com/logos/large/2x/lamborghini-logo-png-transparent.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Lamborghini Aventador SVJ',
+    7200000,
+    'https://i.pinimg.com/736x/ed/ba/b0/edbab04bf51cab6ce8e8df42ade05620.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Lamborghini Aventador SVJ</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 7.200.000</p>
+                    <p><strong>Motor:</strong>V12 6.5 L naturalmente aspirado</p>
+                    <p><strong>Potência:</strong> 770 cv</p>
+                    <p><strong>Torque:</strong> 720 Nm</p>
+                    <p><strong>Tração:</strong> Integral (4WD)</p>
+                    <p><strong>Câmbio:</strong> 7 marchas sequencial</p>
+                    <p><strong>0–100 km/h:</strong> 2,8 s</p>
+                    <p><strong>Velocidade máxima:</strong> 350 km/h</p>
+                </div>
+            </div>
+            <!-- Ferrari SF90 Stradale -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=MvVXL-vBQs0')">
+                    <img src="https://i.pinimg.com/736x/0a/3e/94/0a3e945ca2f70cb827f3e96154214463.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://logo-teka.com/wp-content/uploads/2025/06/ferrari-logo.svg" class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Ferrari SF90 Stradale',
+    7300000,
+    'https://i.pinimg.com/736x/0a/3e/94/0a3e945ca2f70cb827f3e96154214463.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Ferrari SF90 Stradale</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 7.300.000</p>
+                    <p><strong>Motor:</strong>Twin-Turbo V8 4.0 L + 3 motores elétricos</p>
+                    <p><strong>Potência:</strong> 986 cv - 1000 cv</p>
+                    <p><strong>Torque:</strong> 800 Nm</p>
+                    <p><strong>Tração:</strong> Integral (AWD)</p>
+                    <p><strong>Câmbio:</strong> 8-vel. dupla embreagem</p>
+                    <p><strong>0–100 km/h:</strong> 2,5 s</p>
+                    <p><strong>Velocidade máxima:</strong> 340 km/h</p>
+                </div>
+            </div>
+        </div>
+        <!-- Hypercars -->
+        <h2 id="hypercars" class="categoria-titulo">HyperCars</h2>
+        <div class="grid-carros" data-categoria="hypercar">
+            <!-- Bugatti Chiron Super Sport 300+ -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=_qUjQHT5Psc')">
+                    <img src="https://i.pinimg.com/1200x/ce/e6/1f/cee61f779667a487b7cebe485ee89612.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Bugatti_logo.svg/1280px-Bugatti_logo.svg.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Bugatti Chiron Super Sport 300+',
+    17500000,
+    'https://i.pinimg.com/1200x/ce/e6/1f/cee61f779667a487b7cebe485ee89612.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Bugatti Chiron Super Sport 300+</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 17.500.000</p>
+                    <p><strong>Motor:</strong> W16 8.0 L quadriturbo</p>
+                    <p><strong>Potência:</strong> 1.600 cv</p>
+                    <p><strong>Torque:</strong> 1.600 Nm</p>
+                    <p><strong>Tração:</strong> Integral (AWD)</p>
+                    <p><strong>Câmbio:</strong> 7-velocidades dupla embreagem</p>
+                    <p><strong>0–100 km/h:</strong> 2,4 s</p>
+                    <p><strong>Velocidade máxima:</strong> 490 km/h+</p>
+                </div>
+            </div>
+            <!-- Koenigsegg Jesko Absolut -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=LINK')">
+                    <img src="https://i.pinimg.com/736x/b5/85/5f/b5855f5ee4576f9b7761829d81ab99f3.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://www.carlogos.org/logo/Koenigsegg-logo-1994-2048x2048.png" class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Koenigsegg Jesko Absolut',
+    18500000,
+    'https://i.pinimg.com/736x/b5/85/5f/b5855f5ee4576f9b7761829d81ab99f3.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Koenigsegg Jesko Absolut</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 18.500.000</p>
+                    <p><strong>Motor:</strong>V8 5.0 L biturbo</p>
+                    <p><strong>Potência:</strong> 1.600 cv (com E85)</p>
+                    <p><strong>Torque:</strong> 1.500 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> 9 marchas LST (Light Speed Transmission)</p>
+                    <p><strong>0–100 km/h:</strong> 2,5 s</p>
+                    <p><strong>Velocidade máxima:</strong> 530 km/h+</p>
+                </div>
+            </div>
+            <!-- Aston Martin Valkyrie  -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=a57WNM2Yhc8')">
+                    <img src="https://i.pinimg.com/1200x/e0/74/6a/e0746a0fdc73399f8acf169f2f75b531.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://brandeps.com/logo-download/A/Aston-Martin-logo-vector-01.svg" class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Aston Martin Valkyrie',
+    50000000,
+    'https://i.pinimg.com/1200x/e0/74/6a/e0746a0fdc73399f8acf169f2f75b531.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Aston Martin Valkyrie </h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 50.000.000</p>
+                    <p><strong>Motor:</strong> V12 6.5 L aspirado + motor elétrico (híbrido)</p>
+                    <p><strong>Potência:</strong> 1.160 cv (somando híbrido)</p>
+                    <p><strong>Torque:</strong> ~900 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Automático de 7 marchas (seamless shift)</p>
+                    <p><strong>0–100 km/h:</strong> ~2,5 s</p>
+                    <p><strong>Velocidade máxima:</strong> ~402 km/h</p>
+
+                </div>
+            </div>
+        </div>
+        <!-- Conversível -->
+        <h2 id="conversivel" class="categoria-titulo">Conversível</h2>
+        <div class="grid-carros" data-categoria="conversivel">
+            <!-- Maserati GranCabrio -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=1BAp_gD66WM')">
+                    <img src="https://i.pinimg.com/1200x/8f/64/f9/8f64f9ba3d279367d14c0a63b6e279b6.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://1000logos.net/wp-content/uploads/2018/04/Maserati-Logo.png" class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Maserati GranCabrio',
+    1200000,
+    'https://i.pinimg.com/1200x/8f/64/f9/8f64f9ba3d279367d14c0a63b6e279b6.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Maserati GranCabrio</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 1.200.000</p>
+                    <p><strong>Motor:</strong> V8 4.7 L aspirado</p>
+                    <p><strong>Potência:</strong> 460 cv</p>
+                    <p><strong>Torque:</strong> 520 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Automático de 6 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~4,9 s</p>
+                    <p><strong>Velocidade máxima:</strong> 299 km/h</p>
+
+                </div>
+            </div>
+            <!-- Porsche 911 Cabriolet -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=OUPQGEwO6hA')">
+                    <img src="https://cdn.motor1.com/images/mgl/KpEA0/s3/porsche-911-cabriolet-2020-avaliacao-br.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://logodownload.org/wp-content/uploads/2021/02/porsche-logo-1.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Porsche 911 Cabriolet',
+    1249000,
+    'https://cdn.motor1.com/images/mgl/KpEA0/s3/porsche-911-cabriolet-2020-avaliacao-br.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Porsche 911 Cabriolet</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 1.249.000</p>
+                    <p><strong>Motor:</strong> Boxer 6 cilindros 3.0 L biturbo</p>
+                    <p><strong>Potência:</strong> 385 cv</p>
+                    <p><strong>Torque:</strong> 450 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Automático PDK de 8 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~4,2 s</p>
+                    <p><strong>Velocidade máxima:</strong> 293 km/h</p>
+                </div>
+            </div>
+            <!-- Audi R8 Spyder -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=wT-4nESh-4Y')">
+                    <img src="https://i.pinimg.com/1200x/95/fc/69/95fc698170c64466eb5f8b0da5e4061e.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://cdn.freebiesupply.com/logos/large/2x/audi-14-logo-png-transparent.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Audi R8 Spyder',
+    1459990,
+    'https://i.pinimg.com/1200x/95/fc/69/95fc698170c64466eb5f8b0da5e4061e.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Audi R8 Spyder</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 1.459.990</p>
+                    <p><strong>Motor:</strong> V10 5.2 L naturalmente aspirado</p>
+                    <p><strong>Potência:</strong> 620 cv</p>
+                    <p><strong>Torque:</strong> 580 Nm</p>
+                    <p><strong>Tração:</strong> Integral (quattro AWD)</p>
+                    <p><strong>Câmbio:</strong> Automático de 7 marchas (S tronic)</p>
+                    <p><strong>0–100 km/h:</strong> ~3,1 s</p>
+                    <p><strong>Velocidade máxima:</strong> 329 km/h</p>
+                </div>
+            </div>
+        </div>
+        <!-- Pick-ups -->
+        <h2 id="pickups" class="categoria-titulo">Pick-ups</h2>
+        <div class="grid-carros" data-categoria="pickups">
+            <!-- Ram 1500 SRT TRX -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=7v60aeg-6hs')">
+                    <img src="https://i.pinimg.com/1200x/74/6b/58/746b58c214e47f79b937e56218a41cf5.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://www.carlogos.org/car-logos/dodge-logo-1994-640.png" class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Dodge Ram 1500 SRT TRX',
+    900000,
+    'https://i.pinimg.com/1200x/74/6b/58/746b58c214e47f79b937e56218a41cf5.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Ram 1500 SRT TRX</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 900.000</p>
+                    <p><strong>Motor:</strong> V8 6.2 L Supercharged (Hellcat)</p>
+                    <p><strong>Potência:</strong> 712 cv</p>
+                    <p><strong>Torque:</strong> 881 Nm</p>
+                    <p><strong>Tração:</strong> Integral (4x4)</p>
+                    <p><strong>Câmbio:</strong> Automático de 8 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~4,5 s</p>
+                    <p><strong>Velocidade máxima:</strong> 190 km/h</p>
+                </div>
+            </div>
+            <!-- Ford F-150 Raptor R -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=qw9WV4IinfI')">
+                    <img src="https://www.webmotors.com.br/wp-content/uploads/2022/07/18110757/F-150-Raptor-R-2023-frente.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Ford_logo_flat.svg"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Ford F-150 Raptor R',
+    857000,
+    'https://www.webmotors.com.br/wp-content/uploads/2022/07/18110757/F-150-Raptor-R-2023-frente.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Ford F-150 Raptor R</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 857.000</p>
+                    <p><strong>Motor:</strong> V8 5.2 L Supercharged</p>
+                    <p><strong>Potência:</strong> 700 cv</p>
+                    <p><strong>Torque:</strong> 868 Nm</p>
+                    <p><strong>Tração:</strong> Integral (4x4)</p>
+                    <p><strong>Câmbio:</strong> Automático de 10 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~4,5 s</p>
+                    <p><strong>Velocidade máxima:</strong> 180 km/h</p>
+
+                </div>
+            </div>
+            <!-- S10 z71 -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=xqXHErFtfDc')">
+                    <img src="https://i.pinimg.com/736x/2a/a7/a1/2aa7a1bbeb47f8a77f95516f1b15b7b2.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://pngimg.com/uploads/chevrolet/%D1%81hevrolet_PNG116.png" class="logo-montadora">
+                <div class="car-info">
+                    <button class="btn-comprar" onclick="adicionarCarrinho(
+    'S10 z71',
+    300000,
+    'https://i.pinimg.com/736x/2a/a7/a1/2aa7a1bbeb47f8a77f95516f1b15b7b2.jpg'
+  )">
+                        Guardar
+                    </button>
+                    <h4>S10 z71</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 300.000</p>
+                    <p><strong>Motor:</strong> 2.8 L turbodiesel 4 cilindros</p>
+                    <p><strong>Potência:</strong> 200 cv</p>
+                    <p><strong>Torque:</strong> 500 Nm</p>
+                    <p><strong>Tração:</strong> 4x4 (AWD)</p>
+                    <p><strong>Câmbio:</strong> Automático de 6 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~10,4 s</p>
+                    <p><strong>Velocidade máxima:</strong> 180 km/h</p>
+
+                </div>
+            </div>
+        </div>
+        <!-- Premium -->
+        <h2 id="premium" class="categoria-titulo">Premium</h2>
+        <div class="grid-carros" data-categoria="premium">
+            <!-- BMW M4 -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=Qf2fnG5UmdQ')">
+                    <img src="https://i.pinimg.com/736x/e6/d2/99/e6d299f1e2662c1355619cfeef1892e6.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://cdn.freebiesupply.com/logos/large/2x/bmw-logo-png-transparent.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'BMW M4 G82',
+    650000,
+    'https://i.pinimg.com/736x/e6/d2/99/e6d299f1e2662c1355619cfeef1892e6.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>BMW M4 G82</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong>R$ 650.000</p>
+                    <p><strong>Motor:</strong> 6 cilindros em linha 3.0 L biturbo</p>
+                    <p><strong>Potência:</strong> 510 cv</p>
+                    <p><strong>Torque:</strong> 650 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Automático de 8 marchas (M Steptronic)</p>
+                    <p><strong>0–100 km/h:</strong> ~3,9 s</p>
+                    <p><strong>Velocidade máxima:</strong> 290 km/h</p>
+                </div>
+            </div>
+            <!-- Mercedes-AMG GT 63 -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=JbPBHtLstGw')">
+                    <img src="https://i.pinimg.com/1200x/a5/4b/a3/a54ba38328e2eed39cccf78d78ea83b2.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://cdn.freebiesupply.com/logos/large/2x/mercedes-benz-9-logo-png-transparent.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Mercedes-AMG GT 63',
+    1737900,
+    'https://i.pinimg.com/1200x/a5/4b/a3/a54ba38328e2eed39cccf78d78ea83b2.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Mercedes-AMG GT 63</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 1.737.900</p>
+                    <p><strong>Motor:</strong> V8 4.0 L biturbo</p>
+                    <p><strong>Potência:</strong> 585 cv</p>
+                    <p><strong>Torque:</strong> 800 Nm</p>
+                    <p><strong>Tração:</strong> Integral (4MATIC+ AWD)</p>
+                    <p><strong>Câmbio:</strong> Automático de 9 marchas (AMG SPEEDSHIFT MCT)
+                    </p>
+                    <p><strong>0–100 km/h:</strong> ~3,2 s</p>
+                    <p><strong>Velocidade máxima:</strong> 315 km/h</p>
+
+                </div>
+            </div>
+            <!-- Audi RS7 -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=-HVYsb_3v-I')">
+                    <img src="https://i.pinimg.com/1200x/07/aa/94/07aa942bb5314cecec8b487a2af7d026.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://cdn.freebiesupply.com/logos/large/2x/audi-14-logo-png-transparent.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Audi RS7',
+    624990,
+    'https://i.pinimg.com/1200x/07/aa/94/07aa942bb5314cecec8b487a2af7d026.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Audi RS7</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 624.990</p>
+                    <p><strong>Motor:</strong> V8 4.0 L biturbo</p>
+                    <p><strong>Potência:</strong> 600 cv</p>
+                    <p><strong>Torque:</strong> 800 Nm</p>
+                    <p><strong>Tração:</strong> Integral (quattro AWD)</p>
+                    <p><strong>Câmbio:</strong> Automático de 8 marchas (Tiptronic)</p>
+                    <p><strong>0–100 km/h:</strong> ~3,6 s</p>
+                    <p><strong>Velocidade máxima:</strong> 305 km/h</p>
+
+                </div>
+            </div>
+        </div>
+        <!-- Luxury -->
+        <h2 id="luxury" class="categoria-titulo">Luxury</h2>
+        <div class="grid-carros" data-categoria="luxury">
+            <!-- Aston Martin One-77 -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=pxIRDibxFv4')">
+                    <img src="https://i.pinimg.com/736x/1d/d3/8b/1dd38ba99ab29683ac35b3f6df6ff527.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://brandeps.com/logo-download/A/Aston-Martin-logo-vector-01.svg" class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Aston Martin One-77',
+    27500000,
+    'https://i.pinimg.com/736x/1d/d3/8b/1dd38ba99ab29683ac35b3f6df6ff527.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Aston Martin One-77</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 27.500.000</p>
+                    <p><strong>Motor:</strong> V12 7.3 L naturalmente aspirado</p>
+                    <p><strong>Potência:</strong> 750 cv</p>
+                    <p><strong>Torque:</strong> 750 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Automatizado de 6 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~3,7 s</p>
+                    <p><strong>Velocidade máxima:</strong> 354 km/h</p>
+                </div>
+            </div>
+            <!-- Pagani Imola -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=qYT3dFM4Ox0')">
+                    <img src="https://i.pinimg.com/736x/b2/91/2e/b2912e306da1c9088483061bcedeab51.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://cdn.freebiesupply.com/logos/large/2x/pagani-logo-png-transparent.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Pagani Imola',
+    27535140,
+    'https://i.pinimg.com/736x/b2/91/2e/b2912e306da1c9088483061bcedeab51.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Pagani Imola</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 27.535.140</p>
+                    <p><strong>Motor:</strong> V12 6.0 L biturbo (Mercedes-AMG)</p>
+                    <p><strong>Potência:</strong> 838 cv</p>
+                    <p><strong>Torque:</strong> 1.100 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Automatizado de 7 marchas (AMT)</p>
+                    <p><strong>0–100 km/h:</strong> ~2,8 s</p>
+                    <p><strong>Velocidade máxima:</strong> 360 km/h</p>
+
+                </div>
+            </div>
+            <!-- Rolls Royce Boat Tail -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=8GaBm26mUMM')">
+                    <img src="https://i.pinimg.com/736x/9b/f8/02/9bf80296f5469fab27542ce9e4c945be.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://brandeps.com/logo-download/r/rollsroyce-logo-vector-01.svg" class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Rolls Royce Boat Tail',
+    142000000,
+    'https://i.pinimg.com/736x/9b/f8/02/9bf80296f5469fab27542ce9e4c945be.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Rolls Royce Boat Tail</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 142.000.000</p>
+                    <p><strong>Motor:</strong> V12 6.75 L biturbo</p>
+                    <p><strong>Potência:</strong> ~563 cv</p>
+                    <p><strong>Torque:</strong> ~900 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Automático de 8 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~5,0 s</p>
+                    <p><strong>Velocidade máxima:</strong> 250 km/h (limitada)</p>
+
+
+                </div>
+            </div>
+        </div>
+        <!-- Fórmula 1 -->
+        <h2 id="f1" class="categoria-titulo">Fórmula 1</h2>
+        <div class="grid-carros" data-categoria="f1">
+            <!--Red Bull RB21 -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=40hhjqV4ESk')">
+                    <img src="https://i.pinimg.com/1200x/77/ef/c3/77efc38e9503aaf0143eb7b61b7c0106.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://cdn.freebiesupply.com/logos/large/2x/red-bull-racing-formula-one-team-logo-png-transparent.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Red Bull RB21',
+    120000000,
+    'https://i.pinimg.com/1200x/77/ef/c3/77efc38e9503aaf0143eb7b61b7c0106.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Red Bull RB21</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 120.000.000</p>
+                    <p><strong>Motor:</strong> V6 1.6 L turbo híbrido</p>
+                    <p><strong>Potência:</strong> ~1.000 cv</p>
+                    <p><strong>Torque:</strong> N/D (não divulgado oficialmente)</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Sequencial de 8 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~2,5 s</p>
+                    <p><strong>Velocidade máxima:</strong> ~350 km/h</p>
+                </div>
+            </div>
+            <!-- Mercedes AMG F1 W16 E Performance -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=o5v8WOh5qPs')">
+                    <img src="https://i.pinimg.com/736x/d7/c9/d8/d7c9d84e74bb101e23f1a6decc0e513b.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mercedes-AMG_Petronas_Formula_One_Team_Logo_%282026%29.webp/890px-Mercedes-AMG_Petronas_Formula_One_Team_Logo_%282026%29.webp.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Mercedes AMG F1 W16 E Performance',
+    120000000,
+    'https://i.pinimg.com/736x/d7/c9/d8/d7c9d84e74bb101e23f1a6decc0e513b.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Mercedes AMG F1 W16 E Performance</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 120.000.000</p>
+                    <p><strong>Motor:</strong> V6 1.6 L turbo híbrido</p>
+                    <p><strong>Potência:</strong> ~1.000 cv</p>
+                    <p><strong>Torque:</strong> N/D (não divulgado oficialmente)</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Sequencial de 8 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~2,5 s</p>
+                    <p><strong>Velocidade máxima:</strong> ~350 km/h</p>
+                </div>
+            </div>
+            <!-- Ferrari SF-25 -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=ZWKp63JTvgE')">
+                    <img src="https://i.pinimg.com/736x/05/f6/0f/05f60fa2d7141fabb06234a6c8087cb9.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://logo-teka.com/wp-content/uploads/2025/06/ferrari-logo.svg" class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Ferrari SF-25',
+    120000000,
+    'https://i.pinimg.com/736x/05/f6/0f/05f60fa2d7141fabb06234a6c8087cb9.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Ferrari SF-25</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 120.000.000</p>
+                    <p><strong>Motor:</strong> V6 1.6 L turbo híbrido</p>
+                    <p><strong>Potência:</strong> ~1.000 cv</p>
+                    <p><strong>Torque:</strong> N/D (não divulgado oficialmente)</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Sequencial de 8 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~2,5 s</p>
+                    <p><strong>Velocidade máxima:</strong> ~350 km/h</p>
+                </div>
+            </div>
+        </div>
+        <!-- JDMs -->
+        <h2 id="jdms" class="categoria-titulo">JDMs</h2>
+        <div class="grid-carros" data-categoria="jdms">
+            <!--Nissan Skyline GT-R R34 -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=9igIJYdYRkU')">
+                    <img src="https://i.pinimg.com/1200x/ca/64/33/ca64331fdcc52074b299c577f880746c.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://cdn.freebiesupply.com/logos/large/2x/nissan-6-logo-png-transparent.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Nissan Skyline GT-R R34',
+    350000,
+    'https://i.pinimg.com/1200x/ca/64/33/ca64331fdcc52074b299c577f880746c.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Nissan Skyline GT-R R34</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 350.000</p>
+                    <p><strong>Motor:</strong> 6 cilindros em linha 2.6 L
+                        biturbo (RB26DETT)</p>
+                    <p><strong>Potência:</strong> 280 cv (oficial) / ~330 cv
+                        real</p>
+                    <p><strong>Torque:</strong> 392 Nm</p>
+                    <p><strong>Tração:</strong> Integral (ATTESA E-TS AWD)
+                    </p>
+                    <p><strong>Câmbio:</strong> Manual de 6 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~4,9 s</p>
+                    <p><strong>Velocidade máxima:</strong> ~266 km/h
+                        (limitada) / +300 km/h destravado</p>
+                </div>
+            </div>
+            <!-- Toyota Supra MK4 -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=AfMBtnyz5TA')">
+                    <img src="https://i.pinimg.com/736x/a4/c6/d9/a4c6d9388785de20834ec5662587cff5.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://www.freepnglogos.com/uploads/toyota-logo-png/toyota-logos-brands-logotypes-0.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Toyota Supra MK4',
+    500000,
+    'https://i.pinimg.com/736x/a4/c6/d9/a4c6d9388785de20834ec5662587cff5.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Toyota Supra MK4</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 500.000</p>
+                    <p><strong>Motor:</strong> 6 cilindros em linha 3.0
+                        L biturbo (2JZ-GTE)</p>
+                    <p><strong>Potência:</strong> 280 cv (oficial) /
+                        ~320 cv real</p>
+                    <p><strong>Torque:</strong> 431 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Manual de 6 marchas /
+                        Automático de 4 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~4,6 s</p>
+                    <p><strong>Velocidade máxima:</strong> ~250 km/h
+                        (limitada) / +300 km/h destravado</p>
+                </div>
+            </div>
+            <!-- Mazda RX-7 FD3S -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=qYfSbvcZClo')">
+                    <img src="https://i.pinimg.com/736x/c3/4c/75/c34c75df62215b0c7e61fad9e2859e68.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://cdn.freebiesupply.com/logos/large/2x/mazda-2-logo-png-transparent.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Mazda RX-7 FD3S',
+    400000,
+    'https://i.pinimg.com/736x/c3/4c/75/c34c75df62215b0c7e61fad9e2859e68.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Mazda RX-7 FD3S</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 400.000</p>
+                    <p><strong>Motor:</strong> Rotativo 1.3 L
+                        biturbo (13B-REW)</p>
+                    <p><strong>Potência:</strong> 280 cv (oficial) /
+                        ~300 cv real</p>
+                    <p><strong>Torque:</strong> 314 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (RWD)</p>
+                    <p><strong>Câmbio:</strong> Manual de 5 marchas
+                        / Manual de 6 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~5,0 s</p>
+                    <p><strong>Velocidade máxima:</strong> ~250 km/h
+                        (limitada) / +280 km/h destravado</p>
+                </div>
+            </div>
+        </div>
+        <!-- Motos -->
+        <h2 id="motos" class="categoria-titulo">Motos</h2>
+        <div class="grid-carros" data-categoria="motos">
+            <!-- Kawasaki Ninja H2R -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=j8VJXb2LoMM')">
+                    <img src="https://i.pinimg.com/736x/bd/68/cd/bd68cdb2d0fc51c4e73c7a9db313cff9.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://logodownload.org/wp-content/uploads/2019/02/kawasaki-logo-9.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Kawasaki Ninja H2R',
+    300000,
+    'https://i.pinimg.com/736x/bd/68/cd/bd68cdb2d0fc51c4e73c7a9db313cff9.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4> Kawasaki Ninja H2R</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong> R$ 300.000</p>
+                    <p><strong>Motor:</strong> 4 cilindros em linha 998 cc supercharged</p>
+                    <p><strong>Potência:</strong> 310 cv (326 cv com ram air)</p>
+                    <p><strong>Torque:</strong> 165 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (corrente)</p>
+                    <p><strong>Câmbio:</strong> Manual de 6 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~2,5 s</p>
+                    <p><strong>Velocidade máxima:</strong> +400 km/h</p>
+
+                </div>
+            </div>
+            <!-- BMW S 1000 RR -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=fwcJ-1zU3RE')">
+                    <img src="https://i.pinimg.com/736x/c8/73/72/c873729d3abe2618fc81a5b95d2da51c.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://cdn.freebiesupply.com/logos/large/2x/bmw-logo-png-transparent.png"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'BMW S 1000 RR',
+    120000,
+    'https://i.pinimg.com/736x/c8/73/72/c873729d3abe2618fc81a5b95d2da51c.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>BMW S 1000 RR</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong>R$ 120.000</p>
+                    <p><strong>Motor:</strong> 4 cilindros em linha 999 cc</p>
+                    <p><strong>Potência:</strong> 205 cv</p>
+                    <p><strong>Torque:</strong> 113 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (corrente)</p>
+                    <p><strong>Câmbio:</strong> Manual de 6 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~2,8 s</p>
+                    <p><strong>Velocidade máxima:</strong> ~299 km/h</p>
+
+                </div>
+            </div>
+            <!-- Ducati Panigale V4 R -->
+            <div class="car-card">
+                <div class="img-container" onclick="window.open('https://www.youtube.com/watch?v=COrAcPrR8yo')">
+                    <img src="https://i.pinimg.com/1200x/9a/ae/c1/9aaec1d5639e610dca8b138582112f0e.jpg"
+                        class="img-carro">
+                </div>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Ducati_red_logo.PNG"
+                    class="logo-montadora">
+                <button class="btn-comprar" onclick="adicionarCarrinho(
+    'Ducati Panigale V4 R',
+    180000,
+    'https://i.pinimg.com/1200x/9a/ae/c1/9aaec1d5639e610dca8b138582112f0e.jpg'
+  )">
+                    Guardar
+                </button>
+                <div class="car-info">
+                    <h4>Ducati Panigale V4 R</h4>
+                    <button class="btn-specs" onclick="toggleSpecs(this)">
+                        Especificações
+                    </button>
+                </div>
+
+                <div class="specs">
+                    <p><strong>Preço/h:</strong>R$ 180.000</p>
+                    <p><strong>Motor:</strong> V4 998 cc (Desmosedici Stradale R)</p>
+                    <p><strong>Potência:</strong> 221 cv</p>
+                    <p><strong>Torque:</strong> 112 Nm</p>
+                    <p><strong>Tração:</strong> Traseira (corrente)</p>
+                    <p><strong>Câmbio:</strong> Manual de 6 marchas</p>
+                    <p><strong>0–100 km/h:</strong> ~2,6 s</p>
+                    <p><strong>Velocidade máxima:</strong> +300 km/h</p>
+
+                </div>
+            </div>
+        </div>
+        </button>
+        <script src="js/home.js"></script>
+
+</body>
+
+</html>
